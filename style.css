@@ -1,0 +1,104 @@
+/* ============================================================
+   SPANDANA — Dept. of Mechanical Engineering, RPSIT
+   Design system: industrial blueprint / technical drawing
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root{
+  --navy-deep:   #071627;
+  --navy:        #0B2340;
+  --steel:       #1D3F5E;
+  --steel-light: #2B577F;
+  --line:        #9FC3DE;
+  --line-dim:    #4C7191;
+  --paper:       #EDE7D9;
+  --paper-dark:  #DFD6C1;
+  --ink:         #1A1A1A;
+  --brass:       #C9922B;
+  --brass-light: #E8B85C;
+  --orange:      #E6531D;
+  --orange-light:#FF7A45;
+  --white:       #F5F7FA;
+
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+*{ box-sizing: border-box; margin:0; padding:0; }
+
+html{ scroll-behavior: smooth; }
+
+body{
+  font-family: var(--font-body);
+  background: var(--navy-deep);
+  color: var(--white);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img{ max-width:100%; display:block; }
+
+a{ color: inherit; text-decoration: none; }
+
+button{ font-family: inherit; cursor:pointer; border:none; }
+
+::selection{ background: var(--brass); color: var(--navy-deep); }
+
+@media (prefers-reduced-motion: reduce){
+  *{ animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+:focus-visible{
+  outline: 2px solid var(--brass-light);
+  outline-offset: 3px;
+}
+
+/* ---------- Blueprint grid background ---------- */
+.blueprint-grid{
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-color: var(--navy-deep);
+  background-image:
+    linear-gradient(rgba(159,195,222,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(159,195,222,0.07) 1px, transparent 1px),
+    linear-gradient(rgba(159,195,222,0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(159,195,222,0.15) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px;
+  background-position: -1px -1px;
+}
+
+.vignette{
+  position: fixed;
+  inset:0;
+  z-index: 1;
+  background: radial-gradient(ellipse at 50% 30%, transparent 0%, rgba(7,22,39,0.55) 70%, rgba(7,22,39,0.92) 100%);
+  pointer-events: none;
+}
+
+/* ---------- Utility ---------- */
+.eyebrow{
+  font-family: var(--font-mono);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: var(--brass-light);
+}
+
+.corner-frame{
+  position: relative;
+}
+.corner-frame::before,
+.corner-frame::after,
+.corner-frame .cf-tr,
+.corner-frame .cf-bl{
+  content:"";
+  position:absolute;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--brass-light);
+}
+.corner-frame::before{ top:-10px; left:-10px; border-right:none; border-bottom:none; }
+.corner-frame::after{ bottom:-10px; right:-10px; border-left:none; border-top:none; }

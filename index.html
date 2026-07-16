@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPANDANA — Department of Mechanical Engineering, RPSIT</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page1.css">
+</head>
+<body>
+
+<div class="blueprint-grid"></div>
+<div class="vignette"></div>
+
+<!-- decorative technical annotations -->
+<div class="annot annot-1">⌀ 120mm</div>
+<div class="annot annot-2">R 45°</div>
+<div class="annot annot-3">TOL ±0.05</div>
+<div class="annot annot-4">SEC A—A</div>
+
+<!-- ===================== NAV ===================== -->
+<header class="site-nav">
+  <div class="nav-mark">
+    <svg class="nav-gear" viewBox="0 0 100 100" width="30" height="30">
+      <use href="#gear-shape"></use>
+    </svg>
+    <span>RPSIT</span>
+  </div>
+  <a class="nav-cta" href="register.html">Register →</a>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<main>
+  <section class="hero">
+
+    <div class="gear-field" aria-hidden="true">
+      <svg class="gear g1" viewBox="0 0 100 100"><use href="#gear-shape"></use></svg>
+      <svg class="gear g2" viewBox="0 0 100 100"><use href="#gear-shape"></use></svg>
+      <svg class="gear g3" viewBox="0 0 100 100"><use href="#gear-shape"></use></svg>
+    </div>
+
+    <p class="eyebrow hero-eyebrow">R P SARATHY INSTITUTE OF TECHNOLOGY — SALEM</p>
+
+    <div class="dept-tag">
+      <span class="dept-bolt">⚙</span>
+      DEPARTMENT OF MECHANICAL ENGINEERING
+      <span class="dept-bolt">⚙</span>
+    </div>
+
+    <h1 class="event-title">
+      <span class="title-line">SPAN<span class="gear-o">D</span>ANA</span>
+    </h1>
+
+    <p class="tagline">
+      <em>spandana</em> — noun, <em>vibration · pulse · resonance</em>.<br>
+      The annual technical symposium where mechanical minds find their frequency.
+    </p>
+
+    <div class="meta-strip">
+      <div class="meta-item"><span class="meta-label">Presented by</span><span class="meta-value">RPSIT</span></div>
+      <div class="meta-divider"></div>
+      <div class="meta-item"><span class="meta-label">Discipline</span><span class="meta-value">Mechanical Engg.</span></div>
+      <div class="meta-divider"></div>
+      <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value">Registrations Open</span></div>
+    </div>
+
+    <a href="register.html" class="btn-primary">
+      REGISTER FOR SPANDANA
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+  </section>
+
+  <!-- ===================== CAMPUS IMAGE STRIP ===================== -->
+  <section class="campus-section">
+    <p class="eyebrow" style="text-align:center;margin-bottom:14px;">OUR CAMPUS</p>
+    <div class="campus-frame corner-frame">
+      <img src="assets/college-image.jpg" alt="R P Sarathy Institute of Technology campus" class="campus-img"
+           onerror="this.closest('.campus-frame').classList.add('img-missing')">
+      <div class="campus-fallback">
+        <svg viewBox="0 0 24 24" width="40" height="40" fill="none"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6" stroke="currentColor" stroke-width="1.4"/></svg>
+        <p>Drop your campus photo at<br><code>assets/college-image.jpg</code></p>
+      </div>
+      <div class="campus-caption">
+        R P SARATHY INSTITUTE OF TECHNOLOGY &nbsp;·&nbsp; SALEM, TAMIL NADU &nbsp;·&nbsp; EST. 2008
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT STRIP ===================== -->
+  <section class="about-strip">
+    <div class="about-col">
+      <p class="eyebrow">01 — WHAT</p>
+      <p>A celebration of engineering ingenuity: paper presentations, CAD challenges, robo-sprints and hands-on workshops built by the Department of Mechanical Engineering.</p>
+    </div>
+    <div class="about-col">
+      <p class="eyebrow">02 — WHO</p>
+      <p>Open to mechanical, and allied-branch students from every engineering college — bring your team, your ideas, and your curiosity.</p>
+    </div>
+    <div class="about-col">
+      <p class="eyebrow">03 — WHERE</p>
+      <p>R P Sarathy Institute of Technology, Salem–Bangalore Highway, Salem, Tamil Nadu.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-gearline" aria-hidden="true"></div>
+    <p>SPANDANA · Department of Mechanical Engineering · RPSIT</p>
+    <a href="register.html" class="footer-link">Enter your details →</a>
+  </footer>
+</main>
+
+<!-- reusable gear path -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="gear-shape">
+      <path fill="currentColor" d="M50 4 L57 4 L59 15 L68 18 L77 11 L83 17 L76 26 L79 35 L90 37 L90 44 L79 47 L76 56 L83 65 L77 71 L68 64 L59 67 L57 78 L50 78 L43 67 L34 64 L25 71 L19 65 L26 56 L23 47 L12 44 L12 37 L23 35 L26 26 L19 17 L25 11 L34 18 L43 15 Z"/>
+      <circle cx="50" cy="41" r="14" fill="var(--navy-deep)"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>

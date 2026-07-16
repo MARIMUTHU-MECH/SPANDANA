@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register — SPANDANA | Department of Mechanical Engineering, RPSIT</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page2.css">
+</head>
+<body>
+
+<div class="blueprint-grid"></div>
+<div class="vignette"></div>
+
+<header class="site-nav">
+  <a class="nav-mark" href="index.html">
+    <svg class="nav-gear" viewBox="0 0 100 100" width="26" height="26"><use href="#gear-shape"></use></svg>
+    <span>RPSIT</span>
+  </a>
+  <a class="nav-cta" href="index.html">← Back</a>
+</header>
+
+<main class="form-main">
+
+  <div class="form-head">
+    <p class="eyebrow">WORK ORDER · REGISTRATION</p>
+    <h1>ENTER YOUR DETAILS</h1>
+    <p class="form-sub">Department of Mechanical Engineering — SPANDANA, RPSIT</p>
+  </div>
+
+  <!-- =================== FORM CARD =================== -->
+  <div class="ticket corner-frame" id="ticket">
+    <div class="ticket-strip">
+      <span>SPANDANA</span><span>REG. FORM</span><span id="ticket-no">NO. —</span>
+    </div>
+
+    <form id="regForm" novalidate>
+
+      <div class="field">
+        <label for="fullName"><span class="f-idx">01</span>FULL NAME</label>
+        <input type="text" id="fullName" name="fullName" placeholder="e.g. Arun Kumar S" required autocomplete="name">
+        <span class="error" data-for="fullName">Enter your full name</span>
+      </div>
+
+      <div class="field">
+        <label for="collegeName"><span class="f-idx">02</span>COLLEGE NAME</label>
+        <input type="text" id="collegeName" name="collegeName" placeholder="e.g. R P Sarathy Institute of Technology" required autocomplete="organization">
+        <span class="error" data-for="collegeName">Enter your college name</span>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="contact"><span class="f-idx">03</span>CONTACT NUMBER</label>
+          <input type="tel" id="contact" name="contact" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required autocomplete="tel">
+          <span class="error" data-for="contact">Enter a valid 10-digit number</span>
+        </div>
+        <div class="field">
+          <label for="email"><span class="f-idx">04</span>EMAIL ID</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+          <span class="error" data-for="email">Enter a valid email address</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="fileUpload"><span class="f-idx">05</span>UPLOAD FILE <small>(ID card / payment proof / abstract — PDF or image, max 5MB)</small></label>
+        <div class="upload-box" id="uploadBox">
+          <input type="file" id="fileUpload" name="fileUpload" accept=".pdf,.jpg,.jpeg,.png" required>
+          <div class="upload-visual">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 16V4M12 4l-4 4M12 4l4 4M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span id="uploadLabel">Click to attach a file, or drag it here</span>
+          </div>
+        </div>
+        <span class="error" data-for="fileUpload">Please attach a file</span>
+      </div>
+
+      <button type="submit" class="btn-primary submit-btn">
+        SUBMIT ENTRY
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <p class="fine-print">By submitting, your details are recorded for SPANDANA, Dept. of Mechanical Engineering, RPSIT.</p>
+    </form>
+
+    <!-- confirmation state -->
+    <div class="confirm" id="confirmState" hidden>
+      <svg class="confirm-gear" viewBox="0 0 100 100" width="60" height="60"><use href="#gear-shape"></use></svg>
+      <h2>ENTRY LOGGED</h2>
+      <p>Thanks, <span id="confirmName">—</span>. Your registration for <strong>SPANDANA</strong> is recorded.</p>
+      <div class="confirm-id">TICKET <span id="confirmTicket">—</span></div>
+      <a href="index.html" class="footer-link">← Back to event page</a>
+    </div>
+
+  </div>
+</main>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="gear-shape">
+      <path fill="currentColor" d="M50 4 L57 4 L59 15 L68 18 L77 11 L83 17 L76 26 L79 35 L90 37 L90 44 L79 47 L76 56 L83 65 L77 71 L68 64 L59 67 L57 78 L50 78 L43 67 L34 64 L25 71 L19 65 L26 56 L23 47 L12 44 L12 37 L23 35 L26 26 L19 17 L25 11 L34 18 L43 15 Z"/>
+      <circle cx="50" cy="41" r="14" fill="var(--navy-deep)"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>
